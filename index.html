@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gherkin Highlighter - Connector</title>
+</head>
+<body>
+  <script src="https://p.trellocdn.com/power-up.min.js"></script>
+  <script>
+    TrelloPowerUp.initialize({
+      'card-back-section': function (t, options) {
+        return {
+          title: 'Acceptance Criteria (Highlighted)',
+          icon: 'https://cdn-icons-png.flaticon.com/512/1055/1055687.png',
+          content: {
+            type: 'iframe',
+            url: t.signUrl('./card-back-section.html'),
+            height: 500
+          }
+        };
+      }
+    });
+  </script>
+</body>
+</html>
